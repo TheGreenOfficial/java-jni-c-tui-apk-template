@@ -1,0 +1,2 @@
+cd "$env:LOCALAPPDATA\Android\Sdk\platform-tools"
+.\adb.exe install -r "\\wsl.localhost\kali-linux\home\skid\pro\build\app-debug.apk"
