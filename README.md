@@ -1,4 +1,4 @@
-# Android apk - work with Java + C Simple Template
+# Android apk -  Use C to do stuffs in android linux (Simple Template)
 
 A simple template I made because Android Studio was giving me too much pain didn't understand anything gradle or wahtever idk what it is was failing too many files and folders after this I understood some stuffs.
 
